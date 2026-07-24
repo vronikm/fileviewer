@@ -1,0 +1,37 @@
+====================================================================
+ VISOR DE ARCHIVOS - Versión portable (sin instalación)
+====================================================================
+
+CÓMO USAR
+---------
+1. Copie esta carpeta completa a donde desee (disco local, USB, red).
+2. Ejecute "VisorDeArchivos.exe".
+
+No requiere instalar .NET: esta versión es AUTOCONTENIDA (incluye el
+runtime de .NET 8 y todas las dependencias). Funciona en Windows 10/11
+de 64 bits.
+
+IMPORTANTE
+----------
+- Mantenga TODOS los archivos y subcarpetas juntos. El ejecutable
+  necesita las DLL y la subcarpeta "runtimes" para funcionar.
+- La previsualización de PDF usa el Runtime de WebView2 (Microsoft Edge),
+  presente en Windows actualizado. Si falta, el resto de la aplicación
+  funciona igual y el PDF mostrará un aviso. Descarga:
+  https://developer.microsoft.com/microsoft-edge/webview2/
+- La reproducción de algunos formatos de video (AVI) y las imágenes WEBP
+  dependen de los códecs instalados en Windows.
+
+DÓNDE SE GUARDAN LOS DATOS
+--------------------------
+La configuración y los registros se guardan en:
+  %APPDATA%\VisorDeArchivos\   (settings.json y carpeta "logs")
+La aplicación es de SOLO LECTURA: no modifica los archivos que abre.
+
+SEGURIDAD
+---------
+Se ejecuta con los permisos del usuario actual (sin elevación) y usa las
+credenciales de Windows para acceder a ubicaciones de red. No solicita ni
+almacena contraseñas.
+
+====================================================================
